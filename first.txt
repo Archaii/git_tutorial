@@ -1,1 +1,1 @@
-modified my first branch
+Hello my name is Kyle Robin Andaya and I practiced Git and Github today
